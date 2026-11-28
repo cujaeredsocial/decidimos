@@ -44,7 +44,7 @@
           <div class="card-section">
             <p class="help-text"><%= t("decidim.surveys.admin.survey_exchanges.responses.help") %></p>
             <div class="row column">
-              <%= label_tag :responses_file, t("decidim.surveys.admin.survey_exchanges.responses.file") %>
+              <%= label_tag :responses_file, t("decidim.surveys.admin.survey_exchanges.responses.file_html") %>
               <%= file_field_tag :file, id: "responses_file", accept: "application/json,.json", required: true %>
             </div>
             <% if allow_identified_respondents? %>
@@ -56,12 +56,10 @@
                 <p class="help-text"><%= t("decidim.surveys.admin.survey_exchanges.responses.allow_identified_help") %></p>
               </div>
             <% end %>
+            <div class="row column">
+              <%= submit_tag t("decidim.surveys.admin.survey_exchanges.responses.submit"), class: "button button__sm button__secondary" %>
+            </div>
           </div>
-        </div>
-      </div>
-      <div class="item__edit-sticky">
-        <div class="item__edit-sticky-container">
-          <%= submit_tag t("decidim.surveys.admin.survey_exchanges.responses.submit"), class: "button button__sm button__secondary" %>
         </div>
       </div>
     <% end %>

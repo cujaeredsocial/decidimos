@@ -4,11 +4,11 @@ es:
       admin:
         survey_exchanges:
           back: Volver
-          export: Exportar (JSON)
+          export: Exportar (.json)
           import_into: Importar desde archivo
           import_new: Importar encuesta
           menu: Importar / exportar
-          offline: Exportar app offline (HTML)
+          offline: Exportar encuesta offline (.html)
           offline_help: Un único archivo HTML para responder la encuesta sin conexión. Al terminar genera un JSON de respuestas que se importa en "Importar respuestas".
           codes:
             invalid_file: El archivo no es una definición de encuesta válida.
@@ -16,7 +16,7 @@ es:
             questions_not_editable: Esta encuesta ya tiene respuestas y su componente está publicado, así que sus preguntas no se pueden modificar. Solo se pueden importar el título, la descripción, los términos y la configuración.
             stale_reference: La encuesta cambió después de exportar este archivo. Vuelve a exportarla y edita el archivo nuevo.
           edit:
-            help: Exporta la encuesta, edita el archivo JSON y vuelve a importarlo. Con el modo "replace" (por defecto) el archivo es la verdad completa; lo que no aparezca se borra.
+            import_title: Importar encuesta
             locked: Esta encuesta ya tiene respuestas y su componente está publicado. Las preguntas no se pueden cambiar; solo se aplicarán el título, la descripción, los términos y la configuración.
             title: Importar / exportar encuesta
           errors:
@@ -24,10 +24,10 @@ es:
             not_json: El archivo no contiene JSON válido.
             too_big: El archivo supera el tamaño máximo (%{size} KB).
           form:
-            as_new: Tratar como encuesta nueva (ignorar identificadores)
+            as_new: Tratar como encuesta nueva
             as_new_help: Úsalo para copiar aquí una encuesta exportada de otra encuesta u otra instalación. Se borran las preguntas actuales y se crean todas las del archivo.
-            file: Archivo de encuesta (.json, formato decidim.survey)
-            help: Formato descrito en docs/survey-exchange-formats.md. Solo se importa la definición (preguntas, opciones, condiciones y configuración), las respuestas se importan abajo.
+            file_html: Archivo de encuesta (.json, formato <a href="https://github.com/cujaeredsocial/decidimos/blob/main/docs/formato-decidim-survey.md">decidim.survey</a>)
+            help_html: Formato descrito en <a href="https://github.com/cujaeredsocial/decidimos/blob/main/docs/formato-decidim-survey.md">formato-decidim-survey.md</a>. Solo se importa la definición.
             submit: Importar
           import:
             invalid: No se importó nada. Revisa los errores.
@@ -41,17 +41,17 @@ es:
             invalid_signature: La firma de integridad no es válida; el archivo se modificó después de exportarlo.
             stale_reference: Las preguntas de la encuesta cambiaron después de exportar su definición. Vuelve a exportarla y usa los UUID nuevos.
           responses:
-            allow_identified: Permitir atribuir respuestas a usuarios registrados (respondent.kind "user")
-            allow_identified_help: Equivale a responder en nombre de esas personas. Solo para administradores de la organización; queda en el registro de auditoría.
+            allow_identified: Permitir atribuir respuestas a usuarios registrados
+            allow_identified_help: Equivale a responder en nombre de esas personas. Solo para administradores de la organización.
             discarded:
               one: Se descartó 1 respuesta a una pregunta que no se muestra por sus condiciones de visualización.
               other: Se descartaron %{count} respuestas a preguntas que no se muestran por sus condiciones de visualización.
-            file: Archivo de respuestas (.json, formato decidim.survey.responses)
-            help: Importa participaciones de otro sistema (papel, Typeform, ...). Las preguntas y opciones se referencian por los UUID de una exportación de la definición de esta encuesta.
-            report_json: Informe completo (JSON)
+            file_html: Archivo de respuestas (.json, formato <a href="https://github.com/cujaeredsocial/decidimos/blob/main/docs/formato-decidim-survey-responses.md">decidim.survey.responses</a>)
+            help: Importa participaciones de otro sistema (papel, Typeform, encuesta offline .html, etc.).
+            report_json: Informe completo (.json)
             result: 'Respuestas: %{imported} participaciones importadas, %{skipped} omitidas y %{errors} errores.'
             submit: Importar respuestas
             title: Importar respuestas
           new:
-            help: Crea una encuesta nueva en este componente a partir de un archivo exportado (de esta u otra instalación).
+            help: Crea una encuesta nueva en este componente a partir de un archivo exportado.
             title: Importar encuesta desde archivo

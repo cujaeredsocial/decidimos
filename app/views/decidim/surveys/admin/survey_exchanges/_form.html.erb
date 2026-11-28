@@ -6,9 +6,9 @@
       <div class="form__wrapper">
         <div class="card">
           <div class="card-section">
-            <p class="help-text"><%= t("decidim.surveys.admin.survey_exchanges.form.help") %></p>
+            <p class="help-text"><%= t("decidim.surveys.admin.survey_exchanges.form.help_html") %></p>
             <div class="row column">
-              <%= label_tag :file, t("decidim.surveys.admin.survey_exchanges.form.file") %>
+              <%= label_tag :file, t("decidim.surveys.admin.survey_exchanges.form.file_html") %>
               <%= file_field_tag :file, accept: "application/json,.json", required: true %>
             </div>
             <% if show_as_new %>
@@ -20,12 +20,10 @@
                 <p class="help-text"><%= t("decidim.surveys.admin.survey_exchanges.form.as_new_help") %></p>
               </div>
             <% end %>
+            <div class="row column">
+              <%= submit_tag t("decidim.surveys.admin.survey_exchanges.form.submit"), class: "button button__sm button__secondary" %>
+            </div>
           </div>
-        </div>
-      </div>
-      <div class="item__edit-sticky">
-        <div class="item__edit-sticky-container">
-          <%= submit_tag t("decidim.surveys.admin.survey_exchanges.form.submit"), class: "button button__sm button__secondary" %>
         </div>
       </div>
     <% end %>

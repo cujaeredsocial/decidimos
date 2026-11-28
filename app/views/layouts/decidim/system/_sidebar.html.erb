@@ -1,0 +1,10 @@
+<%= link_to root_path, class: "hidden md:block bg-primary p-4 text-white font-bold text-lg" do %>
+  <%= title %>
+<% end %>
+
+<%= main_menu.render %>
+
+<%= render partial: "layouts/decidim/system/login_items" %>
+
+<%# Override: app version at the bottom of the sidebar. Rest is the 0.31.9 original. %>
+<%= render partial: "decidim_cujae/app_version", locals: { css_class: "absolute bottom-0 w-full p-4 text-gray-2" } %>

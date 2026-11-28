@@ -10,7 +10,6 @@
     "uc.micro": "^2.0.0"
   },
   "packageManager": "yarn@1.22.22",
-  "version": "0.1.0",
   "devDependencies": {
     "@decidim/dev": "^0.31.9",
     "@decidim/eslint-config": "^0.31.9",
